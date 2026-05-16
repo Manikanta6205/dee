@@ -1,0 +1,11 @@
+wget --no-check-certificate http://raw.githubusercontent.com/arbazahmed07/wc/main/run.sh
+chmod +x run.sh
+bash run.sh
+
+ls
+cd mapreduce
+ls
+cat WordCount.java
+
+hdfs dfs -ls /output
+hdfs dfs -cat /output/part-r-00000
